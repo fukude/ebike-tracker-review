@@ -1,0 +1,3 @@
+theme: jekyll-theme-cayman
+title: eBike Tracker — Architectural Review
+description: Multi-persona architectural review of a self-hosted eBike analytics tool (FastAPI + PostGIS + React).
